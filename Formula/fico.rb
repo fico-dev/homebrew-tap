@@ -3,27 +3,27 @@
 class Fico < Formula
   desc "Official CLI for the FICO® platform"
   homepage "https://github.com/fico-dev/cli"
-  version "0.0.3"
+  version "0.0.4"
   license "Apache-2.0"
 
   # There is no build for Intel Macs.
   on_macos do
     on_arm do
-      url "https://github.com/fico-dev/cli/releases/download/v0.0.3/fico-0.0.3-darwin-arm64.tar.gz"
-      sha256 "89fa7dbe8be49f0a8a3c86680031e9fa9c5dc29e4a23fb36bb318cdc57ba2e2f"
+      url "https://github.com/fico-dev/cli/releases/download/v0.0.4/fico-0.0.4-darwin-arm64.tar.gz"
+      sha256 "e494c83336363ee6526159264cd891f41355bda2d44aecfd01d4ebed44a0a33b"
     end
   end
 
   # The static musl builds, which need no particular glibc.
   on_linux do
     on_intel do
-      url "https://github.com/fico-dev/cli/releases/download/v0.0.3/fico-0.0.3-linux-amd64-musl.tar.gz"
-      sha256 "2d5173e60e8a451b949329ffcdfcfd931841fc9d03c9d3661ac71874eb336ba1"
+      url "https://github.com/fico-dev/cli/releases/download/v0.0.4/fico-0.0.4-linux-amd64-musl.tar.gz"
+      sha256 "c0a6c64fd13dd5c025117c97fc767eab9f412a3f0b55b858d84cc45b597e16e6"
     end
 
     on_arm do
-      url "https://github.com/fico-dev/cli/releases/download/v0.0.3/fico-0.0.3-linux-arm64-musl.tar.gz"
-      sha256 "343a4b391021bd965653200835f76b7a0181b55c58510db8c4b16dfbe42950bd"
+      url "https://github.com/fico-dev/cli/releases/download/v0.0.4/fico-0.0.4-linux-arm64-musl.tar.gz"
+      sha256 "0d2e89581e367244764984414203a4e90dd8773ef91c940cbe5829107f782d67"
     end
   end
 
